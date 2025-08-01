@@ -1,0 +1,10 @@
+.DS_Store
+package-lock.json
+node_modules
+dist
+*.cer
+*.key
+config.json
+*.pem
+test
+temp

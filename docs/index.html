@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+    <link href="/assets/images/favicon.png" rel="icon" />
+    <title>Progetto Portale Appunti</title>
+    <meta name="description" content="Your ThemeForest item Name and description">
+    <meta name="author" content="harnishdesign.net">
+
+    <!-- Stylesheet
+  ============================== -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" type="text/css" href="/assets/vendor/bootstrap/css/bootstrap.min.css" />
+    <!-- Font Awesome Icon -->
+    <link rel="stylesheet" type="text/css" href="/assets/vendor/font-awesome/css/all.min.css" />
+    <!-- Magnific Popup -->
+    <link rel="stylesheet" type="text/css" href="/assets/vendor/magnific-popup/magnific-popup.min.css" />
+    <!-- Highlight Syntax -->
+    <link rel="stylesheet" type="text/css" href="/assets/vendor/highlight.js/styles/github.css" />
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/stylesheet.css" />
+  </head>
+  <body data-spy="scroll" data-target=".idocs-navigation" data-offset="125">
+
+    <!-- Preloader -->
+    <div class="preloader">
+      <div class="lds-ellipsis">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+    <!-- Preloader End -->
+
+    <!-- Document Wrapper   
+  =============================== -->
+    <div id="main-wrapper">
+
+
+
+      <!-- Content
+    ============================ -->
+      <div id="content" role="main">
+
+        <!-- Sidebar Navigation
+    ============================ -->
+        <div class="idocs-navigation bg-dark docs-navigation-dark">
+          <ul class="nav flex-column ">
+            <li class="nav-item"><a class="nav-link active" href="#analisifunzionale">Analisi Funzionale</a>
+            </li>
+
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#infrastructure">infrastructure</a></li>
+
+            <li class="nav-item"><a class="nav-link" href="#UML">UML</a>
+              <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link" href="#umlcasiduso">Casi d'uso</a></li>
+                <li class="nav-item"><a class="nav-link" href="#umloggetti">Oggetti</a></li>
+                <li class="nav-item"><a class="nav-link" href="#umlstato">Stato</a></li>
+                <li class="nav-item"><a class="nav-link" href="#umlsequenza">Sequenza</a></li>
+                <li class="nav-item"><a class="nav-link" href="#umler">Entity Relationship</a></li>
+                <li class="nav-item"><a class="nav-link" href="#logicalscheme">Logical Scheme</a></li>
+
+
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#contenuti">Contenuti</a>
+
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#wireframes">Wireframes/StoryBoard</a></li>
+
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#progetto">Il progetto</a>
+              <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link" href="#link">Link al progetto</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+
+        <div class="idocs-content">
+          <div class="container">
+
+            <section id="analisifunzionale">
+              <h1>Documentazione</h1>
+              <h2>Portale Appunti</h2>
+              <p>
+                Lo scopo di questo progetto è quello di creare una piattaforma <strong><b>"social media"</b></strong> nella quale si possono condividere appunti/testi decidendo se dargli visibilità pubblica, 
+                quindi sfruttando di fatto le funzionalità offerte dal social media, oppure privata, facendo sì che la piattaforma funga da spazio personale in cui salvare i propri appunti/testi. 
+                <br>
+                  L'applicazione è composta da una pagina iniziale di <b>home</b>, nella quale verrà dato il benvenuto e verrà imposta una <u>registrazione/login</u> per usufruire delle funzionalità del portale.
+                  Dopo la registrazione/Login l'utente avrà a disposizione un'<b>Area Personale</b> che offrirà le seguenti funzionalità:<br>
+                <ul>
+                  <li> <u>Creazione</u> di appunti (inizialmente privati);</li>
+                  <li> <u>Modifica</u> di appunti (proprietari) già esistenti;</li>
+                  <li> <u>Cambiare</u> visibilità degli appunti (privati/pubblici);</li>
+                  <li> <u>Cancellare</u> appunti (proprietari);</li>
+                </ul>
+                Per <b>creare</b> un nuovo documento, basterà andare nella propria area personale che predisporrà un apposito pulsante. Una volta cliccato, verrà visualizzata
+                una modale con due "tabs", una che permetterà un "drag and drop", di un file docx/pdf, per poter creare l'appunto a partire dal documento e una per scrivere il documento
+                a mano con un apposito <b>editor di testo</b>.
+                <br><br>
+                Ad avvenuto upload del documento o approvazione del testo, apparirà una modale che permetterà di assegnare un titolo al proprio documento, inserire tag pre esistenti o inserirne di nuovi,
+                e decidere la visibilità del proprio documento (privato/pubblico). <br><br>
+                Dopo che l'utente avrà pubblicato, potrà vedere il post nell'area del proprio profilo, e passando su esso col cursore del mouse
+                verrà renderizzata l'icona di un lucchetto (bloccato o sbloccato in base alla visibilità del post), che se cliccato cambierà la visibilità di esso, quella di un cestino che se cliccato, dopo aver confermato
+                l'azione, eliminerà <b>definitivamente</b> il post, e quella di "esportazione", che darà scelta se esportare il documento in formato docx o pdf.
+                <br><br>
+                Il caso della modifica di un documento è simile a quello della creazione: sarà visualizzato un editor di testo precompilato con l'attuale versione del documento. 
+                Una volta che il testo verrà approvato verrà direttamente "pubblicato".
+                <br><br>
+                <b>In qualsiasi momento sarà possibile creare nuovi <u>tag</u> da assegnare alle proprie pubblicazioni attraverso un apposito pulsante nell'area personale che se cliccato vedrà aprirsi una modale che richiederà
+                l'inserimento del tag vero e prorio e un colore.</b><br><br>
+                L'insieme dei post dell'ultima settimana (In ordine a partire dal più recente) degli utenti seguiti saranno il contenuto del <b>feed</b>, situato nella pagina di <b>home</b>. 
+                <br><br>
+                Ogni appunto sarà rappresentato con una forma rettangolare che conterrà una "preview" del documento, la valutazione media del post (da 1 a 5), la possibilità di valutare il post in maniera anonima ed il nome dell'autore del post (in sovraimpressione),
+                che una volta cliccato, aprirà il profilo dell'utente con i propri followers, i seguiti, la propria "bio", di un massimo di 150 caratteri e un elenco dei propri post.
+                Ogni volta che un post verrà cliccato, sarà aperta una modale con l'intero testo e un'icona che permetterà di visualizzare il post a schermo intero.
+                <br>
+  
+                <br>E' inoltre presente una <b>barra di ricerca</b>, nella quale sarà possibile: <br>
+                <ul>
+                  <li><u>Ricercare appunti</u> per tag.</li>
+                  <li><u>Ricercare profili</u> per nome.</li>
+                </ul>
+                <br>
+                Una volta effettuata la ricerca verranno renderizzati tutti i post risultanti con la stessa logica di 
+                renderizzazione precedentemente spiegata.
+              </p>
+              <hr>
+              <div class="row">
+                <div class="col-sm-6 col-lg-4">
+                  <ul class="list-unstyled">
+                    <li><strong>Classe/Anno:</strong> 5°C Informatica - 24/25</li>
+                    <li><strong>Author:</strong>Angelo Ripamonti, Luca Avveduto, Alexandros Kotis & Simone Cinquetti</li>
+                  </ul>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                  <ul class="list-unstyled">
+                    <li><strong class="font-weight-700">Creato:</strong> 3 Aprile 2025</li>
+                    <li><strong>Ultima modifica:</strong> 7 Aprile 2025</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <hr class="divider">
+
+            <section id="infrastructure">
+              <h2>Infrastructure</h2>
+              <p class="lead">Di seguito l'infrastruttura del progetto</p>
+              <picture>
+                <img src="/assets/schemas/infrastracture/SchemaInfrastruttura.drawio.png" alt="Schema Infrastruttura">
+              </picture>
+
+            </section>
+
+            <hr class="divider">
+
+
+            <section id="UML">
+              <h2>UML</h2>
+              <p class="lead">Qui vanno inseriti i vari diagrammi UML</p>
+
+            </section>
+
+            <section id="umlcasiduso">
+              <h2>Diagramma di Casi d'uso</h2>
+              <p class="lead">Di seguito il diagramma dei casi d'uso</p>
+              <picture>
+                <img src="/assets/schemas/diagrams/SchemaCasiUso.drawio.png" alt="Diagramma dei Casi d'Uso">
+              </picture>
+
+            </section>
+
+            <section id="umloggetti">
+              <h2>Diagrammi di oggetti</h2>
+              <p class="lead">Di seguito i diagrammi dei componenti</p>
+              <picture>
+                <img src="/assets/schemas/diagrams/SchemaOggetti.drawio.png" alt="Diagramma di Componenti">
+              </picture>
+
+              <h2>Diagrammi di oggetti lato Server</h2>
+              <picture>
+              <img src="/assets/schemas/diagrams/SchemaOggettiServer.drawio.png" alt="Diagramma di Componenti Server">
+              </picture>
+
+            </section>
+
+            <section id="umlstato">
+              <h2>Diagrammi di Stato</h2>
+              <p class="lead">Di seguito il diagramma di stato </p>
+              <picture>
+                <img src="/assets/schemas/diagrams/SchemaStato.drawio.png" alt="Diagramma di Stato">
+              </picture>
+            </section>
+
+            <section id="umlsequenza">
+              <h2>Diagrammi di Sequenza</h2>
+              <p class="lead">Di seguito il diagramma di sequenza</p>
+              <picture>
+                <img src="/assets/schemas/diagrams/SchemaSequenza.drawio.png" alt="Diagramma di Sequenza ">
+              </picture>
+            </section>
+
+            <section id="umler">
+              <h2>Schema E/R</h2>
+              <p class="lead">Di seguito lo schema e/r</p>
+              <picture>
+                <img src="/assets/schemas/ER/SchemaER.drawio.png" alt="Schema E/R">
+              </picture>
+            </section>
+
+            <hr class="divider">
+
+            <section id="logicalscheme">
+              <h2>Logical Scheme</h2>
+              <p class="lead">Di seguito lo schema logico <br>
+                <strong><b>Users</b></strong>(<u>email</u>, userame, bio, password, password_salt, path_thumbnall) <br>
+                <strong><b>Seguire_Users</b></strong>(<u>followedEmail</u>(FK), <u>folowEmail</u>(FK)) <br>
+                <strong><b>Feedbacks</b></strong>(<u>email</u>(FK), <u>idNotes</u>(FK), created_at, n_start) <br>
+                <strong><b>Modifica_Notes</b></strong>(<u>email</u>(FK), <u>idNotes</u>(FK), created_at) <br>
+                <strong><b>Notes</b></strong>(<u>idNotes</u>, emailUsers(FK), path_note, created_at, visibility) <br>
+                <strong><b>Tags</b></strong>(<u>name</u>) <br>
+                <strong><b>Avere_Notes_Tags</b></strong>(<u>idNotes</u>(FK), <u>name</u>(FK)) <br>
+
+              </p>
+            </section>
+
+            <hr class="divider">
+
+            <section id="contenuti">
+              <h2>Contenuti del progetto</h2>
+              <p class="lead">In questa sezione vanno inseriti i contenuti, organizzati in tabella e con un numero di
+                immagini significative</p>
+
+            </section>
+
+            <hr class="divider">
+
+            <section id="wireframes">
+              <h2>Wireframes</h2>
+              <iframe width="768" height="432" src="https://miro.com/app/embed/uXjVIGVkEAs=/?pres=1&frameId=3458764625732524641&embedId=810885577263" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+
+              <h2>StoryBoard</h2>
+              <iframe width="768" height="432" src="https://miro.com/app/embed/uXjVI_dIWs8=/?pres=1&frameId=3458764625732524641&embedId=138652110247" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+              
+              <hr class="divider">
+
+              <section id="progetto">
+                <h2>Il progetto</h2>
+                <p class="lead">In questa sezione vanno inserite ulteriori informazioni aggiuntive (es. credenziali) ed il
+                  link al progetto </p>
+
+                <section id="link">
+                  <h2>Link al progetto</h2>
+                  <a href="/index.html">Link al progetto</a>
+
+                </section>
+
+          </div>
+        </div>
+
+      </div>
+      <!-- Content end -->
+
+      <!-- Footer
+    ============================ -->
+      <footer id="footer" class="section bg-dark footer-text-light">
+        <div class="container">
+
+          <p class="text-center">ITT e LSSA "Molinari" - Milano <a href="progettimolinari.it">Progetti Molinari</a>. Tutti
+            i diritti riservati</p>
+
+        </div>
+      </footer>
+      <!-- Footer end -->
+
+    </div>
+    <!-- Document Wrapper end -->
+
+    <!-- Back To Top -->
+    <a id="back-to-top" data-toggle="tooltip" title="Back to Top" href="javascript:void(0)"><i
+        class="fa fa-chevron-up"></i></a>
+
+    <!-- JavaScript
+  ============================ -->
+    <script src="/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Highlight JS -->
+    <script src="/assets/vendor/highlight.js/highlight.min.js"></script>
+    <!-- Easing -->
+    <script src="/assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+    <!-- Magnific Popup -->
+    <script src="/assets/vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+    <!-- Custom Script -->
+    <script src="/assets/js/theme.js"></script>
+  </body>
+</html>

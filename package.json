@@ -1,0 +1,49 @@
+{
+  "name": "portale_appunti",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "npm install -y",
+    "start": "npm run build && node ./src/index.js",
+    "test": "node ./src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AngeloRipamonti/PortaleAppunti.git"
+  },
+  "keywords": [
+    "js",
+    "nodejs",
+    "html",
+    "idocs",
+    "express",
+    "css",
+    "mysql"
+  ],
+  "author": "Angelo Ripamonti, Alexandros Kotis, Luca Avveduto & Simone Cinquetti",
+  "license": "CC-BY-NC-ND-4.0",
+  "bugs": {
+    "url": "https://github.com/AngeloRipamonti/PortaleAppunti/issues"
+  },
+  "homepage": "https://github.com/AngeloRipamonti/PortaleAppunti#readme",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "bulma": "^1.0.4",
+    "bulma-checkbox": "^1.2.1",
+    "bulma-switch-control": "^1.2.2",
+    "crypto": "^1.0.1",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "http": "^0.0.1-security",
+    "mysql2": "^3.14.0",
+    "nodemailer": "^6.9.15",
+    "path": "^0.12.7",
+    "quill": "^2.0.3",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "pm2": "^6.0.5"
+  }
+}
